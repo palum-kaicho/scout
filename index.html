@@ -1,306 +1,58 @@
-<!DOCTYPE html>
-<html lang="ja">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Gemaris スカウト業務マニュアル</title>
-    <style>
-        * { box-sizing: border-box; }
-        body { font-family: sans-serif; line-height: 1.6; color: #333; max-width: 800px; margin: 0 auto; padding: 15px; word-break: break-all; }
-        h1 { font-size: 1.5rem; border-bottom: 2px solid #333; padding-bottom: 10px; }
-        h2 { font-size: 1.2rem; background: #eee; padding: 10px; margin-top: 30px; border-radius: 4px; }
-        h3 { font-size: 1rem; color: #555; margin-top: 20px; }
-        p { font-size: 0.95rem; }
-        ul { padding-left: 20px; font-size: 0.95rem; }
-        details { border: 1px solid #ccc; padding: 12px; margin: 10px 0; border-radius: 6px; background: #fff; }
-        summary { font-weight: bold; cursor: pointer; font-size: 0.95rem; margin-bottom: 8px; }
-        
-        /* 検索キーワード用スタイル */
-        .keyword-list { list-style: none; padding: 0; margin: 0; }
-        .keyword-list li { padding: 4px 0; border-bottom: 1px solid #eee; font-size: 0.9rem; }
-        .keyword-btn { background: #0066cc; color: #fff; border: none; padding: 10px; cursor: pointer; border-radius: 4px; font-weight: bold; width: 100%; font-size: 0.9rem; margin-top: 10px; text-align: center; }
-
-        pre { background: #f4f4f4; padding: 12px; border: 1px solid #ddd; white-space: pre-wrap; word-wrap: break-word; font-size: 0.85rem; border-radius: 4px; }
-        .copy-btn { background: #333; color: #fff; border: none; padding: 12px 20px; cursor: pointer; border-radius: 4px; font-weight: bold; margin-bottom: 10px; width: 100%; font-size: 0.95rem; text-align: center; }
-        .copy-btn:active, .keyword-btn:active { background: #555; }
-        .danger { color: red; font-weight: bold; }
-        .flow { font-weight: bold; color: #0066cc; font-size: 0.9rem; line-height: 1.8; }
-    </style>
-</head>
-<body>
-
-<h1>Gemaris <br>スカウトマニュアル</h1>
-
-<h2>1. スカウト業務の目的</h2>
-<h3>目的</h3>
-<p>Gemarisでは、ライブ配信アプリ「Palmu」で活動する可能性を持った人材を発掘し、その人自身の魅力を活かした活動環境を提供しています。SNS上から配信活動に興味を持つ可能性がある方を探し、Gemarisのサービスを知っていただくことを目的とします。</p>
-
-<h3>スカウト担当者の役割</h3>
-<p>第一段階では「Gemarisを知ってもらう」「興味を持ってもらう」「詳細説明につなげる」ことが目的です。無理な勧誘や契約獲得を目的とした対応はNGです。</p>
-
-<h2>2. スカウト業務全体の流れ</h2>
-<p class="flow">① SNSで候補者を探す<br>↓<br>② DMを送る<br>↓<br>③ 返信対応をする<br>↓<br>④ 公式LINE・応募フォームへ誘導する</p>
-
-<h2>3. スカウト対象者の検索方法</h2>
-<p>各SNS（X, Instagram, TikTokなど）の検索機能を使用し、以下のキーワード例から対象者を探します。</p>
-
-<details>
-    <summary> 配信アプリ（パラメーター検索）</summary>
-    <ul id="kw1" class="keyword-list">
-<li>"https://www.pococha.com"</li><li>"https://www.spooncast.net/jp/live"</li><li>"https://twitcasting.tv/"</li><li>"https://reality.app/viewer"</li><li>"https://17.live/ja/live"</li><li>"https://iriam.com/"</li><li>"https://mixch.tv/"</li><li>"https://www.tiktok.com"</li>    </ul>
-    <button class="keyword-btn" onclick="copyList('kw1')">このグループをコピー</button>
-</details>
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Gemaris | Scout Handbook</title><style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#f5f6f8;color:#292a32;font:15px/1.85 "Yu Gothic","Hiragino Sans",Meiryo,sans-serif}header{background:#191920;color:white;padding:38px max(24px,calc((100% - 1240px)/2));border-bottom:4px solid #d62828}header h1{font-size:clamp(25px,4vw,42px);line-height:1.2;margin:12px 0}header p{margin:0;color:#d0d0d7}.brand,.chapter{font-size:12px;letter-spacing:.15em;font-weight:bold;color:#d62828}header .brand{color:#ff8585}.wrap{max-width:1280px;margin:auto;padding:24px}.layout{display:grid;grid-template-columns:280px minmax(0,1fr);gap:28px}aside{position:sticky;top:16px;align-self:start;max-height:calc(100vh - 32px);overflow:auto;background:white;border:1px solid #e2e3e8;border-radius:12px;padding:16px}aside h3{font-size:13px;color:#a51f25;margin:16px 0 5px}aside a{display:block;color:#45454d;text-decoration:none;font-size:13px;padding:5px 8px;border-radius:5px}aside a:hover,aside a:focus{background:#fff0f0;color:#a51f25}.toolbar{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:20px}button{background:white;border:1px solid #ccc;border-radius:8px;padding:8px 12px;font:inherit;cursor:pointer}button:hover{border-color:#d62828}section{margin-bottom:32px}h2{font-size:24px;margin:0 0 12px}details{background:white;border:1px solid #e1e2e7;border-radius:10px;margin:10px 0;scroll-margin-top:20px;overflow:hidden}summary{cursor:pointer;list-style:none;padding:16px;display:flex;align-items:center;gap:12px;font-weight:bold}summary::-webkit-details-marker{display:none}summary:after{content:'＋';margin-left:auto;color:#a51f25}details[open]>summary:after{content:'−'}details[open]>summary{background:#fff5f5;border-bottom:1px solid #f1dddd}.num{color:#b5252b;font-size:13px}.content{padding:8px 20px 18px}.content p{margin:12px 0}.check{display:flex;gap:10px;align-items:start;padding:10px 0;border-bottom:1px solid #eee}.check input{margin-top:7px;accent-color:#b5252b}.call{padding:10px 14px;border-left:3px solid #b5252b;background:#fff1f1}.good{background:#edf7f1;border-color:#32734d}.note{background:white;border-left:4px solid #d62828;padding:14px 18px;margin-bottom:20px}footer{text-align:center;color:#666;font-size:12px;padding:20px}#tocToggle{display:none}[hidden]{display:none!important}:focus-visible{outline:2px solid #a51f25;outline-offset:2px}@media(max-width:850px){.layout{display:block}aside{position:static;max-height:none;margin-bottom:20px}#tocToggle{display:block;margin-bottom:10px}.wrap{padding:16px}}@media print{header{background:white;color:black;padding:12px}header p{color:#333}aside,.toolbar,#tocToggle,footer{display:none!important}.layout{display:block}.wrap{padding:0}details{break-inside:avoid}summary:after{display:none}body{background:white}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+aside{max-height:calc(100vh - 40px);overflow-y:auto;overscroll-behavior:contain} @media(max-width:900px){aside{max-height:none;overflow:visible}}
 
-<details>
-    <summary> 趣味系</summary>
-    <ul id="kw2" class="keyword-list">
-        <li>#コスプレ</li><li>#歌ってみた</li><li>#弾き語り</li><li>#メイク</li><li>#量産型女子</li><li>#地雷系女子</li><li>#地雷系</li>
-    </ul>
-    <button class="keyword-btn" onclick="copyList('kw2')">このグループをコピー</button>
-</details>
+pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#f7f7f9;border:1px solid #e2e3e8;border-radius:8px;padding:16px;font:inherit} .copy{color:#a51f25;font-size:13px} .kw{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px solid #eee}.kw span{overflow-wrap:anywhere} .actions{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0} table{width:100%;border-collapse:collapse}td,th{padding:9px;border-bottom:1px solid #ddd;text-align:left;vertical-align:top} .flow{font-weight:bold;color:#a51f25} .muted{color:#666;font-size:13px} @media print{button{display:none!important}}</style></head><body><header><div class="brand">GEMARIS / INTERNAL DOCUMENT</div><h1>SCOUT HANDBOOK</h1><p>スカウト業務ガイドライン ｜ Version 1.0（運用案）｜ 2026.11</p></header><div class="wrap"><div class="note"><strong>才能を発掘し、新たな活動の可能性を提供する。</strong><br>人材発掘から面談・所属への引き継ぎまでの業務ガイドです。</div><button id="tocToggle" aria-expanded="true">目次・関連資料を開閉</button><div class="layout"><aside><div class="brand">CONTENTS</div><h3>CHAPTER 01　基本方針</h3><a href="#s1">01. スカウト業務の目的</a><a href="#s2">02. 業務全体の流れ</a><h3>CHAPTER 02　人材発掘</h3><a href="#s3">03. 対象者の選定</a><a href="#s4">04. 配信アプリのパラメーター検索</a><h3>CHAPTER 03　DM送信</h3><a href="#s5">05. 送信前チェックリスト</a><a href="#s6">06. 対象者別DMテンプレート</a><a href="#s7">07. DM追記用フレーズ</a><a href="#s8">08. DM送信ルール</a><h3>CHAPTER 04　返信対応</h3><a href="#s9">09. 質問別返信テンプレート</a><a href="#s10">10. 面談・公式LINEへの案内</a><a href="#s11">11. リマインド</a><h3>CHAPTER 05　活動管理</h3><a href="#s12">12. スカウト記録・重複防止</a><a href="#s13">13. 事務所への報告</a><h3>CHAPTER 06　リスク管理</h3><a href="#s14">14. 禁止事項</a><a href="#s15">15. 未成年者への対応・情報管理</a><a href="#s16">16. トラブル発生時</a><h3>関連資料</h3><a href="https://live-gemaris.com/Streamer/" target="_blank" rel="noopener noreferrer">ライバー募集ページ ↗</a><a href="https://live-gemaris.com/management/" target="_blank" rel="noopener noreferrer">マネジメント成果報酬制度 ↗</a></aside><main><div class="toolbar"><button id="expand">全展開</button><button id="collapse">全折りたたみ</button></div><p id="status" role="status" class="muted"></p><section><div class="chapter">CHAPTER 01</div><h2>基本方針</h2><details id="s1" open><summary><span class="num">01</span>スカウト業務の目的</summary><div class="content"><p>Gemarisでは、ライブ配信アプリ「Palmu」で活動する可能性を持った人材を発掘し、その人自身の魅力を活かした活動環境を提供しています。</p><div class="call">第一段階の目的は、Gemarisを知ってもらい、興味を持ってもらい、詳細説明につなげることです。無理な勧誘や契約締結の強要は行いません。</div></div></details><details id="s2" ><summary><span class="num">02</span>業務全体の流れ</summary><div class="content"><p class="flow">候補者の検索・選定 → 重複確認 → DM送信 → 返信対応 → 面談・公式LINEへの案内 → 事務所への引き継ぎ</p><p>所属後の支援はマネージャーマニュアルを参照してください。</p></div></details></section><section><div class="chapter">CHAPTER 02</div><h2>人材発掘</h2><details id="s3" ><summary><span class="num">03</span>対象者の選定</summary><div class="content"><ul><li>配信経験者：現在または過去に配信活動をしている方。</li><li>活動経験者：Vライバー、歌い手、ゲーム実況者など。</li><li>未経験者：趣味や特技、表現活動に関心がある方。</li><li>投稿内容や活動状況を確認し、本人の意思や所属先との契約を尊重する。</li></ul><p class="muted">分類は選定の参考であり、成果を保証する優先順位ではありません。</p></div></details><details id="s4" ><summary><span class="num">04</span>配信アプリのパラメーター検索</summary><div class="content"><p>既存の検索キーワードを使用してください。</p><div class="kw"><span id="kw0">&quot;https://www.pococha.com&quot;</span><button class="copy" data-copy="kw0">コピー</button></div><div class="kw"><span id="kw1">&quot;https://www.spooncast.net/jp/live&quot;</span><button class="copy" data-copy="kw1">コピー</button></div><div class="kw"><span id="kw2">&quot;モイ！iPhoneからキャス配信中&quot;</span><button class="copy" data-copy="kw2">コピー</button></div><div class="kw"><span id="kw3">&quot;モイ！Androidからキャス配信中&quot;</span><button class="copy" data-copy="kw3">コピー</button></div><div class="kw"><span id="kw4">&quot;https://reality.app/viewer&quot;</span><button class="copy" data-copy="kw4">コピー</button></div><div class="kw"><span id="kw5">&quot;#IRIAM で配信中！&quot;</span><button class="copy" data-copy="kw5">コピー</button></div><div class="kw"><span id="kw6">&quot;https://s.avvy.live&quot;</span><button class="copy" data-copy="kw6">コピー</button></div><div class="actions"><button data-group="kw" data-sep="space">グループを一括コピー</button><button data-group="kw" data-sep="or">X用 OR検索文をコピー</button></div><p class="muted">OR検索文は既存の語句を結合したものです。検索結果はSNSの仕様により異なります。</p></div></details></section><section><div class="chapter">CHAPTER 03</div><h2>DM送信</h2><details id="s5" ><summary><span class="num">05</span>送信前チェックリスト</summary><div class="content"><label class="check"><input type="checkbox">プロフィール・投稿内容を確認した</label><label class="check"><input type="checkbox">所属状況を確認できる範囲で確認した</label><label class="check"><input type="checkbox">過去の連絡・重複スカウトを確認した</label><label class="check"><input type="checkbox">勧誘を拒否している方ではない</label><label class="check"><input type="checkbox">候補者名・担当者名・差し込み文を確認した</label><label class="check"><input type="checkbox">送信可能な時間帯である</label></div></details><details id="s6" ><summary><span class="num">06</span>対象者別DMテンプレート</summary><div class="content"><p class="call">【候補者名】【担当者名】【投稿に合わせた一言】は送信前に置き換えてください。事実に即した内容を使用します。</p><h3>未経験者向け（報酬説明あり）</h3><button class="copy" data-copy="t1">文章をコピー</button><pre id="t1">【候補者名】様、はじめまして！
+ライブ配信アプリ「Palmu」の提携エージェンシー、Gemarisの【担当者名】と申します。
 
-<details>
-    <summary> ナイトワーク系</summary>
-    <ul id="kw3" class="keyword-list">
-        <li>#ホスト</li><li>#コンカフェ</li><li>#コンセプトカフェ</li><li>#キャバ嬢</li><li>#キャバクラ</li><li>#ガールズバー</li><li>#ガルバ</li><li>#夜職</li>
-    </ul>
-    <button class="keyword-btn" onclick="copyList('kw3')">このグループをコピー</button>
-</details>
+【投稿に合わせた一言】
+ライブ配信にご興味がないかと思い、ご連絡いたしました！
 
-<h2>4. スカウトDMテンプレート</h2>
+Palmuは、スマートフォンひとつで気軽にライブ配信を始められるアプリです。
+弊社では配信ノルマやペナルティもなく、ご自身のペースで活動いただけます。
 
-<h3>未経験者向け</h3>
-<details><summary>テンプレートを開く</summary>
-<button class="copy-btn" onclick="copyText('tmpl1')">タップしてコピー</button>
-<pre id="tmpl1">xxxxx 様
+【Gemarisの報酬還元率】
+・月間収益3万円未満：100％
+・月間収益3万円以上10万円未満：110％
+・月間収益10万円以上30万円未満：115％
+・月間収益30万円以上：120％
 
-はじめまして。突然のDM失礼いたします。
-ライバー事務所「Gemaris」のxxxxxと申します。
+※ Palmuの通常報酬に加え、条件に応じて最大20％を弊社から追加でお支払いいたします。
 
-現在、Gemarisでは「配信経験はないけれど、自分らしい発信を始めたい」という方を対象に、配信アプリ「Palmu」で活動いただけるライバー様を募集しております。
+少しでもご興味がございましたら、お気軽にご返信ください！
 
-＜ボーナス制度＞
-■ 最大19万5千円
+ご検討のほど、よろしくお願いいたします。</pre><h3>未経験者向け（短文）</h3><button class="copy" data-copy="t2">文章をコピー</button><pre id="t2">【候補者名】様、はじめまして！
+ライブ配信アプリ「Palmu」の提携エージェンシー、Gemarisの【担当者名】と申します。
 
-＜弊社のサポート例＞
-■ セルフプロプラン
-・還元率 最大120%
-■ フルサポートプラン
-・配信機材の無償貸与
+【投稿に合わせた一言】
+ライブ配信活動をご案内できればと思い、ご連絡いたしました！
+弊社では配信ノルマやペナルティもなく、未経験の方でもご自身のペースで活動いただけます。
 
-少しでもご興味をお持ちいただけましたら、公式サイト内の応募フォームや公式LINEにてお気軽にご応募ください。
+少しでもご興味がございましたら、お気軽にご返信ください！</pre><h3>配信経験者向け</h3><button class="copy" data-copy="t3">文章をコピー</button><pre id="t3">【候補者名】様、はじめまして！
+ライブ配信アプリ「Palmu」の提携エージェンシー、Gemarisの【担当者名】と申します。
 
-もちろん、こちらのDMからのご相談やご質問も歓迎しております。
+配信活動を拝見し、新たな活動の場としてPalmuをご案内できればと思い、ご連絡いたしました。
+弊社では配信ノルマやペナルティを設けておりません。現在の活動との並行についてもご相談いただけます。
+これまでの実績によってはプレミアライバーの申請要件を満たす可能性もございます。
 
-xxxxx様とお話しできる機会を心より楽しみにしております。
+少しでもご興味がございましたら、お気軽にご返信ください！</pre><h3>VTuber・Vライバー向け</h3><button class="copy" data-copy="t4">文章をコピー</button><pre id="t4">【候補者名】様、はじめまして！
+ライブ配信アプリ「Palmu」の提携エージェンシー、Gemarisの【担当者名】と申します。
 
-▼Gemaris公式サイト
-https://live-gemaris.com/</pre>
-</details>
+投稿を拝見し、活動内容に魅力を感じ、ご連絡いたしました！
+Palmuでは顔出しをせず、イラストなどを使用したラジオ配信も可能です。新たなファンとの交流の場としてご検討いただければ幸いです。
 
-<h3>経験者向け</h3>
-<details><summary>テンプレートを開く</summary>
-<button class="copy-btn" onclick="copyText('tmpl2')">タップしてコピー</button>
-<pre id="tmpl2">xxxxx 様
+少しでもご興味がございましたら、お気軽にご返信ください！</pre></div></details><details id="s7" ><summary><span class="num">07</span>DM追記用フレーズ</summary><div class="content"><p>実際に確認した投稿に合わせ、自然な一文に整えて使用してください。</p><div class="kw"><span id="ph0">投稿から伝わる雰囲気や世界観に魅力を感じ</span><button class="copy" data-copy="ph0">コピー</button></div><div class="kw"><span id="ph1">使用されているイラストや投稿全体の世界観がとても素敵で</span><button class="copy" data-copy="ph1">コピー</button></div><div class="kw"><span id="ph2">統一感のあるビジュアルや世界観が印象的で</span><button class="copy" data-copy="ph2">コピー</button></div><div class="kw"><span id="ph3">投稿から伝わるセンスや表現力に魅力を感じ</span><button class="copy" data-copy="ph3">コピー</button></div><div class="kw"><span id="ph4">独特な言葉選びや表現力に惹かれ</span><button class="copy" data-copy="ph4">コピー</button></div><div class="kw"><span id="ph5">既にファンを惹きつける魅力をお持ちだと感じ</span><button class="copy" data-copy="ph5">コピー</button></div><button data-group="ph" data-sep="line">フレーズ一覧をコピー</button></div></details><details id="s8" ><summary><span class="num">08</span>DM送信ルール</summary><div class="content"><ul><li>推奨時間：20:00〜22:00（優先S）、12:00〜13:00（優先A）、8:00〜9:00（優先B）。既存の運用目安です。</li><li><strong>NG時間：22:00〜8:00</strong>（先方からの連絡の場合は受信から30分以内であればレスポンスOK）。</li><li>リマインドは一通まで。返信がない場合の過度な追跡は禁止。</li><li>丁寧な言葉遣いを徹底し、相手の投稿に合わせた一言を添える。</li></ul></div></details></section><section><div class="chapter">CHAPTER 04</div><h2>返信対応</h2><details id="s9" ><summary><span class="num">09</span>質問別返信テンプレート</summary><div class="content"><h3>興味があります</h3><button class="copy" data-copy="t5">文章をコピー</button><pre id="t5">ご返信ありがとうございます！
+ぜひ一度、15分ほどのオンライン面談にて、活動内容や報酬制度についてご説明できればと思います。
+ご都合のよろしい日時をお伺いしてもよろしいでしょうか？</pre><h3>未経験でも大丈夫ですか？</h3><button class="copy" data-copy="t6">文章をコピー</button><pre id="t6">もちろん大丈夫です！ 未経験の方でも活動を始められるよう、配信準備や活動についてサポートいたします。</pre><h3>ノルマはありますか？</h3><button class="copy" data-copy="t7">文章をコピー</button><pre id="t7">弊社では配信ノルマやペナルティは設けておりません。ご自身のペースで活動いただけます。</pre><h3>どれくらい稼げますか？</h3><button class="copy" data-copy="t8">文章をコピー</button><pre id="t8">収益は配信時間やランク、リスナーさんからの応援状況などによって異なります。具体的な報酬の仕組みは面談にてご説明いたします。</pre><h3>他事務所に所属しています</h3><button class="copy" data-copy="t9">文章をコピー</button><pre id="t9">ご返信ありがとうございます！ 現在の所属先との契約内容によってご案内できる条件が異なりますので、差し支えなければ現在の活動状況をお伺いしてもよろしいでしょうか？</pre><h3>検討します</h3><button class="copy" data-copy="t10">文章をコピー</button><pre id="t10">承知いたしました！ ぜひゆっくりご検討ください。気になることがございましたら、お気軽にご連絡ください。</pre><h3>興味ありません</h3><button class="copy" data-copy="t11">文章をコピー</button><pre id="t11">ご返信いただきありがとうございます！ 承知いたしました。今後のご活動も応援しております。</pre></div></details><details id="s10" ><summary><span class="num">10</span>面談・公式LINEへの案内</summary><div class="content"><p>興味を示した方にはオンライン面談をご案内し、候補者の活動名・SNS URL・相談内容・希望日時を事務所へ共有してください。所属手続きや契約条件は事務所の案内に従います。</p><h3>公式LINE案内</h3><button class="copy" data-copy="t12">文章をコピー</button><pre id="t12">詳細なご案内やお手続きについては、Gemaris公式LINEにてご案内いたします。
+https://line.me/R/ti/p/@739xdjxc?ts=08042258&amp;oat_content=url</pre></div></details><details id="s11" ><summary><span class="num">11</span>リマインド</summary><div class="content"><p>未返信の場合のみ一通まで。辞退や勧誘拒否があった場合は送信しません。送信間隔は7日程度を運用案とします。</p><h3>リマインド</h3><button class="copy" data-copy="t13">文章をコピー</button><pre id="t13">たびたび恐れ入ります。Gemarisの【担当者名】です。
+先日お送りいたしましたメッセージの件で、念のためリマインドさせていただきました✨
 
-はじめまして。突然のDM失礼いたします。
-ライバー事務所「Gemaris」のxxxxxと申します。
+「まだ配信を始めるか決めていない」「ちょっと興味はあるけど不安」という状態でも全く問題ございません。
+アプリの雰囲気や具体的な条件など、気になることがあればいつでもお気軽にお声がけください。
 
-xxxxx様のこれまでの配信活動をさらに活かしながら、より多くの方に届けていける環境をご提案できればと思い、ご連絡いたしました。
+もし少しでもご興味がございましたら、「話だけ聞いてみたい」と一言だけでもご返信いただけますと幸いです！
 
-現在のxxxxxでの配信活動との兼業も大歓迎です。
+※恐れ入りますが、既にご確認いただいていた場合や、興味がなかった場合はこのままご放念ください。
 
-＜ボーナス制度＞
-■ 最大19万5千円
-
-＜弊社のサポート例＞
-■ セルフプロ
-・還元率 最大120%
-
-■ フルサポート
-・配信機材の無償貸与
-
-少しでもご興味をお持ちいただけましたら、公式サイトまたは公式LINEより、お気軽にご応募ください。
-
-もちろん、こちらのDMからのご相談やご質問も歓迎しております。
-
-まずは情報交換やご相談だけでも大歓迎ですので、ぜひお気軽にご連絡ください。
-
-xxxxx様とお話しできる機会を心より楽しみにしております。
-
-▼ Gemaris公式サイト
-https://live-gemaris.com/</pre>
-</details>
-
-<h3>プレミアム対象者向け</h3>
-<details><summary>テンプレートを開く</summary>
-<button class="copy-btn" onclick="copyText('tmpl3')">タップしてコピー</button>
-<pre id="tmpl3">xxxxx 様
-
-はじめまして。突然のDM失礼いたします。
-ライバー事務所「Gemaris」のxxxxxと申します。
-
-xxxxx様のこれまでの配信活動をさらに活かしながら、より多くの方に届けていける環境をご提案できればと思い、ご連絡いたしました。
-
-現在のxxxxxでの配信活動との兼業も大歓迎です。
-
-また、弊社が業務提携している配信プラットフォーム「Palmu」では、他配信アプリで実績をお持ちのライバー様を対象に、プレミアスタートキャンペーンを実施しております。
-
- ▼ Palmu プレミアライバー詳細
- https://live-gemaris.com/premier-campaign.html
-
-少しでもご興味をお持ちいただけましたら、公式サイト内の応募フォームや公式LINEより、お気軽にご応募ください。
-
-もちろん、こちらのDMからのご相談やご質問も歓迎しております。
-
-まずは情報交換やご相談だけでも大歓迎ですので、ぜひお気軽にご連絡ください。
-
-xxxxx様とお話しできる機会を心より楽しみにしております。
-
- ▼ Gemaris公式サイト
- https://live-gemaris.com/</pre>
-</details>
-
-<h3>追加①：趣味・ナイトワーク発掘向け（キャンペーン）</h3>
-<details><summary>テンプレートを開く</summary>
-<button class="copy-btn" onclick="copyText('tmpl4')">タップしてコピー</button>
-<pre id="tmpl4">xxxxx 様
-
-はじめまして。突然のDM失礼いたします。
-Gemaris（https://live-gemaris.com/）というライバー事務所で活動をしております、神楽と申します。
-
-ナイトワーク関連/趣味関連についての投稿を探していたところ、xxxxx様のxxxxxxをみつけて、その他の投稿も簡単に拝見しましたが、△△△△△△△△、ぜひ一度お声がけさせていただきたいと思い、ご連絡いたしました。
-
-弊社では、配信アプリ「Palmu」と業務提携しており、配信者としてのポテンシャルをお持ちの方を中心に、一緒に活動いただけるライバーを募集しております。
-
-なお、「Palmu」では、過去にPalmuでの配信経験のない方を対象に、キャンペーンを実施しております。
-
-▼ Palmu キャンペーン報酬詳細
-https://live-gemaris.com/palmu-bonus.html
-
-※ 8月デビュー限定で顔出しライバーの達成ボーナス2倍キャンペーンを実施中（最大39万円）
-
-公式サイトに応募フォームや公式LINEをご用意しております。
-少しでもご興味をお持ちいただけましたら、お気軽にご応募ください。
-
-もちろん、こちらのDMからのご相談やご質問も歓迎しております。
-
-xxxxx様とお話しできる機会を心より楽しみにしております。</pre>
-</details>
-
-<h3>追加②：枠シェア経由・兼業歓迎向け</h3>
-<details><summary>テンプレートを開く</summary>
-<button class="copy-btn" onclick="copyText('tmpl5')">タップしてコピー</button>
-<pre id="tmpl5">xxxxx 様
-
-はじめまして。突然のDM失礼いたします。
-Gemaris（https://live-gemaris.com/）というライバー事務所で活動をしております、神楽と申します。
-
-xxxxxで配信活動をされている配信者についての投稿を探していたところ、xxxxx様の枠シェアをみつけてその他の投稿も簡単に拝見しましたが、xxxxxxxxxx、ぜひ一度お声がけさせていただきたいと思い、ご連絡いたしました。
-
-弊社では、配信アプリ「Palmu」と業務提携しており、他媒体ですでに配信活動のご経験があるライバー様を中心に、一緒に活動いただける方を募集しております。
-
-なお、「Palmu」では、過去にPalmuでの配信経験のない方を対象に、キャンペーンを実施しております。
-
-▼ Palmu キャンペーン報酬詳細
-https://live-gemaris.com/palmu-bonus.html
-
-※ 8月デビュー限定で顔出しライバーの達成ボーナス2倍キャンペーンを実施中（最大39万円）
-
-現在のxxxxxでの配信活動との兼業も大歓迎です。
-
-公式サイトに応募フォームや公式LINEをご用意しております。
-少しでもご興味をお持ちいただけましたら、お気軽にご応募ください。
-
-もちろん、こちらのDMからのご相談やご質問も歓迎しております。
-
-まずは情報交換やご相談だけでも大歓迎ですので、ぜひお気軽にご連絡ください。
-
-xxxxx様とお話しできる機会を心より楽しみにしております。</pre>
-</details>
-
-<h3>追加③：枠シェア経由・プレミア対象向け</h3>
-<details><summary>テンプレートを開く</summary>
-<button class="copy-btn" onclick="copyText('tmpl6')">タップしてコピー</button>
-<pre id="tmpl6">xxxxx 様
-
-はじめまして。突然のDM失礼いたします。
-Gemaris（https://live-gemaris.com/）というライバー事務所で活動をしております、神楽と申します。
-
-xxxxxで配信活動をされている配信者様についての投稿を探していたところ、xxxxx様の枠シェアをみつけてその他の投稿も簡単に拝見しましたが、△△△△△△△△、ぜひ一度お声がけさせていただきたいと思い、ご連絡いたしました。
-
-弊社では、配信アプリ「Palmu」と業務提携しており、他媒体ですでに配信活動のご経験があるライバー様を中心に、一緒に活動いただける方を募集しております。
-
-なお、「Palmu」では、既に配信実績をお持ちのライバー様を対象に、プレミアスタートキャンペーンを実施しております。
-
-▼ Palmu プレミアライバー詳細
-https://live-gemaris.com/premier-campaign.html
-※8月デビューのプレミア顔出しライバー限定で、達成ボーナス最大70万円
-
-現在のxxxxxでの配信活動との兼業も大歓迎です。
-
-公式サイトに応募フォームや公式LINEをご用意しております。
-少しでもご興味をお持ちいただけましたら、お気軽にご応募ください。
-
-もちろん、こちらのDMからのご相談やご質問も歓迎しております。
-
-まずは情報交換やご相談だけでも大歓迎ですので、ぜひお気軽にご連絡ください。
-
-xxxxx様とお話しできる機会を心より楽しみにしております。</pre>
-</details>
-
-<div style="background: #f9f9f9; padding: 15px; border-radius: 6px; border: 1px dashed #999; margin-bottom: 20px;">
-    <h3>💡 DM追記用フレーズ集（△△△△△△△△に挿入）</h3>
-    <p>相手の投稿に合わせて、以下のフレーズを組み合わせてみてください。</p>
-    <ul id="phrase-list" style="margin: 0; padding-left: 20px;">
-        <li>投稿から伝わる雰囲気や世界観に魅力を感じ</li>
-        <li>使用されているイラストや投稿全体の世界観がとても素敵で</li>
-        <li>統一感のあるビジュアルや世界観が印象的で</li>
-        <li>投稿から伝わるセンスや表現力に魅力を感じ</li>
-        <li>独特な言葉選びや表現力に惹かれ魅力を感じ</li>
-        <li>既にファンを惹きつける魅力をお持ちだと感じ</li>
-    </ul>
-    <button class="keyword-btn" onclick="copyList('phrase-list')" style="background: #555;">フレーズリストをコピー</button>
-</div>
-
-<h2>5. DM送信ルール</h2>
-<ul>
-    <li>推奨時間：20:00〜22:00（優先S）、12:00〜13:00（優先A）、8:00〜9:00（優先B）</li>
-    <li><span class="danger">NG時間：22:00〜8:00</span>（※先方からの連絡の場合は受信から30分以内であればレスポンスOK）</li>
-    <li>同一人物への複数回送信は禁止、返信がない場合の過度な追跡は禁止。</li>
-    <li>丁寧な言葉遣いを徹底し、相手の投稿内容に合わせた一言を添えると返信率が向上します。</li>
-</ul>
-
-<h2>6. スカウト活動禁止事項</h2>
-<ul>
-    <li><strong>虚偽説明：</strong>実際には存在しない条件や報酬を提示すること。</li>
-    <li><strong>他事務所への誹謗中傷：</strong>他社や他事務所を否定する発言。</li>
-    <li><strong>契約締結の強要：</strong>本人の意思を無視した加入促進。</li>
-    <li><strong>NG時間帯の執拗な連絡：</strong>22:00〜8:00の連絡や返信催促。</li>
-    <li><strong>個人SNSへの過度な追跡：</strong>複数SNSへの大量接触。</li>
-    <li><strong>無断での個人情報取得：</strong>住所・本人確認情報などを不正取得する行為。</li>
-    <li><strong>契約権限を超えた条件提示：</strong>独断で報酬条件や特別待遇を約束すること。</li>
-</ul>
-
-<script>
-    // キーワードリストを一括コピーする関数
-    function copyList(id) {
-        const items = document.querySelectorAll('#' + id + ' li');
-        let text = "";
-        items.forEach(li => { text += li.innerText + " "; });
-        navigator.clipboard.writeText(text.trim()).then(() => {
-            alert("コピー完了！");
-        });
-    }
-
-    // テンプレート用コピー関数
-    function copyText(id) {
-        const text = document.getElementById(id).innerText;
-        navigator.clipboard.writeText(text).then(() => {
-            alert("コピー完了！");
-        });
-    }
-</script>
-
-</body>
-</html>
+▼ Gemaris ライバー募集ページ
+https://live-gemaris.com/Streamer/</pre></div></details></section><section><div class="chapter">CHAPTER 05</div><h2>活動管理</h2><details id="s12" ><summary><span class="num">12</span>スカウト記録・重複防止</summary><div class="content"><p>事務所指定の管理方法で、必要な範囲の情報を記録・共有することを推奨します。</p><ul><li>担当者・使用SNS・活動名・プロフィールURL</li><li>初回DM日・リマインド日・対応状況</li><li>面談・所属・辞退・デビュー状況</li><li>引き継ぎに必要な活動実績や相談内容</li></ul><p>送信前に既存記録を確認し、辞退者への再勧誘や重複連絡を避けます。</p></div></details><details id="s13" ><summary><span class="num">13</span>事務所への報告</summary><div class="content"><p>面談希望、契約・報酬に関する質問、所属先との問題、苦情などは事務所へ共有してください。送信件数だけでなく、返信・面談・所属・デビューの状況も振り返ることを推奨します。</p></div></details></section><section><div class="chapter">CHAPTER 06</div><h2>リスク管理</h2><details id="s14" ><summary><span class="num">14</span>禁止事項</summary><div class="content"><ul><li>虚偽説明、収益やランク到達の保証</li><li>他事務所への誹謗中傷、契約違反を促す行為</li><li>契約締結の強要、独断での特別待遇や報酬の約束</li><li>NG時間帯の執拗な連絡、複数SNSへの大量接触</li><li>重複スカウト、辞退者への再勧誘</li><li>無断での個人情報取得・公開、DM内容の無断公開</li><li>SNS規約に違反する自動送信や制限回避</li><li>Gemaris関係者であることを偽る行為</li></ul></div></details><details id="s15" ><summary><span class="num">15</span>未成年者への対応・情報管理</summary><div class="content"><ul><li>年齢や保護者同意など必要な条件は事務所に確認し、条件を満たさない状態で手続きを進めない。</li><li>未成年者への私的な接触、不適切な言動、個人的な面会の誘導は行わない。</li><li>本人確認書類や住所などは個人DMで求めず、事務所指定の手続きへ案内する。</li><li>候補者情報は業務に必要な範囲で取り扱い、無断共有しない。</li></ul></div></details><details id="s16" ><summary><span class="num">16</span>トラブル発生時</summary><div class="content"><p>苦情や認識違いが発生した場合は、感情的な返信を避け、必要な経緯を保存して事務所へ相談してください。独断で契約条件や補償を約束しないでください。</p></div></details></section></main></div></div><footer>© Gemaris Scout Handbook</footer><script>const ds=[...document.querySelectorAll('main details')];document.querySelector('#expand').onclick=()=>ds.forEach(d=>d.open=true);document.querySelector('#collapse').onclick=()=>ds.forEach(d=>d.open=false);document.querySelectorAll('aside a[href^="#"]').forEach(a=>a.addEventListener('click',()=>{document.querySelector(a.hash).open=true}));const toggle=document.querySelector('#tocToggle'),toc=document.querySelector('aside');toggle.onclick=()=>{const hide=!toc.hidden;toc.hidden=hide;toggle.setAttribute('aria-expanded',String(!hide))};matchMedia('(min-width:851px)').addEventListener('change',e=>{if(e.matches){toc.hidden=false;toggle.setAttribute('aria-expanded','true')}});async function copy(s,b){try{if(navigator.clipboard&&isSecureContext){await navigator.clipboard.writeText(s)}else{const t=document.createElement('textarea');t.value=s;document.body.append(t);t.select();const ok=document.execCommand('copy');t.remove();if(!ok)throw Error()}const old=b.dataset.label||b.textContent;b.dataset.label=old;b.textContent='コピーしました';clearTimeout(b._timer);b._timer=setTimeout(()=>b.textContent=old,1600)}catch(e){document.querySelector('#status').textContent='コピーできませんでした。文章を選択して手動でコピーしてください。'}}document.querySelectorAll('[data-copy]').forEach(b=>b.onclick=()=>copy(document.getElementById(b.dataset.copy).textContent,b));document.querySelectorAll('[data-group]').forEach(b=>b.onclick=()=>copy([...document.querySelectorAll('.kw span[id^="'+b.dataset.group+'"]')].map(x=>x.textContent).join(({space:' ',or:' OR ',line:'\n'})[b.dataset.sep]),b));let states=[];addEventListener('beforeprint',()=>{states=ds.map(d=>d.open);ds.forEach(d=>d.open=true)});addEventListener('afterprint',()=>ds.forEach((d,i)=>d.open=states[i]));</script></body></html>
